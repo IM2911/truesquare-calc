@@ -1,4 +1,5 @@
 import { COMMON_SOURCES as S, type Source } from "./types";
+import { EXTRA_GUIDES } from "./guides-extra";
 
 export interface GuideSection {
   heading: string;
@@ -22,7 +23,7 @@ export interface Guide {
   sources: Source[];
 }
 
-export const GUIDES: Guide[] = [
+const BASE_GUIDES: Guide[] = [
   {
     slug: "how-much-concrete-do-i-need",
     title: "How Much Concrete Do I Need? A Practical Guide",
@@ -540,6 +541,8 @@ export const GUIDES: Guide[] = [
     sources: [S.rhsMulch, S.nistConversion],
   },
 ];
+
+export const GUIDES: Guide[] = [...BASE_GUIDES, ...EXTRA_GUIDES];
 
 export function getGuide(slug: string): Guide | undefined {
   return GUIDES.find((g) => g.slug === slug);

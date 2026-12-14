@@ -87,6 +87,7 @@ export const landscapingContent: Record<string, CalculatorContent> = {
     ],
     sources: [S.nistConversion],
     related: ["gravel-calculator", "gravel-driveway-calculator", "mulch-calculator", "cubic-yard-calculator"],
+    guide: "choosing-gravel-types",
     affiliate: ["landscaping", "measuring"],
   },
 
@@ -209,6 +210,7 @@ export const landscapingContent: Record<string, CalculatorContent> = {
     ],
     sources: [S.nistConversion, S.rhsMulch],
     related: ["mulch-calculator", "gravel-calculator", "cubic-yard-calculator", "pea-gravel-calculator"],
+    guide: "how-much-soil-for-a-raised-bed",
     affiliate: ["landscaping", "measuring"],
   },
 };

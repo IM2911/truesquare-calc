@@ -83,7 +83,7 @@ export const roofingCarpentryContent: Record<string, CalculatorContent> = {
     ],
     sources: [S.arma, S.icc, S.nistConversion],
     related: ["roof-pitch-calculator", "board-foot-calculator"],
-    guide: "how-to-calculate-roof-pitch",
+    guide: "roofing-squares-bundles-pitch-factor",
     safety: ROOF_SAFETY,
     affiliate: ["roofing", "measuring", "safety"],
   },
@@ -125,6 +125,7 @@ export const roofingCarpentryContent: Record<string, CalculatorContent> = {
     ],
     sources: [S.nhla, S.woodHandbook, S.nistConversion],
     related: ["board-and-batten-calculator", "roof-pitch-calculator"],
+    guide: "board-feet-and-lumber-sizes",
     affiliate: ["woodworking", "measuring", "safety"],
   },
 
@@ -166,6 +167,7 @@ export const roofingCarpentryContent: Record<string, CalculatorContent> = {
     ],
     sources: [S.nistConversion],
     related: ["board-foot-calculator", "flooring-waste-calculator"],
+    guide: "board-and-batten-spacing",
     affiliate: ["woodworking", "measuring", "safety"],
   },
 };

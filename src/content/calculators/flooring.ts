@@ -120,6 +120,7 @@ export const flooringContent: Record<string, CalculatorContent> = {
     ],
     sources: [S.nistConversion, S.tcna],
     related: ["tile-calculator", "grout-calculator", "shower-tile-calculator"],
+    guide: "how-much-extra-flooring-to-buy",
     affiliate: ["flooring", "measuring"],
   },
 
@@ -157,7 +158,7 @@ export const flooringContent: Record<string, CalculatorContent> = {
     ],
     sources: [S.tcna, S.nistConversion],
     related: ["tile-calculator", "shower-tile-calculator", "flooring-waste-calculator"],
-    guide: "how-many-tiles-do-i-need",
+    guide: "how-much-grout-do-i-need",
     affiliate: ["tiling", "safety"],
   },
 };
